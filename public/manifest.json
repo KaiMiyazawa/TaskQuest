@@ -22,7 +22,7 @@
     "https://www.googleapis.com/*"
   ],
   "oauth2": {
-    "client_id": "REPLACE_WITH_CLIENT_ID.apps.googleusercontent.com",
+    "client_id": "521855555473-dvqj4oc0bgl2v5u72gdb68d9dqprt47n.apps.googleusercontent.com",
     "scopes": [
       "https://www.googleapis.com/auth/tasks.readonly"
     ]
