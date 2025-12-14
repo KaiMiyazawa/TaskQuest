@@ -1,0 +1,20 @@
+{
+  "name": "taskquest-extension",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "rm -rf dist && mkdir -p dist",
+    "build:background": "esbuild src/background/index.ts --bundle --format=esm --target=es2020 --outfile=dist/background.js",
+    "build:popup": "esbuild src/popup/index.ts --bundle --format=esm --target=es2020 --outfile=dist/popup.js --loader:.css=text",
+    "build:options": "esbuild src/options/index.ts --bundle --format=esm --target=es2020 --outfile=dist/options.js --loader:.css=text",
+    "copy-public": "cp -r public/* dist",
+    "build": "npm run clean && npm-run-all --parallel build:background build:popup build:options && npm run copy-public",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.258",
+    "esbuild": "^0.20.2",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.3.3"
+  }
+}

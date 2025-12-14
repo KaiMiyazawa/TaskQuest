@@ -1,0 +1,77 @@
+:root {
+  --bg: #0f172a;
+  --panel: #111827;
+  --accent: #22d3ee;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  font-family: 'Manrope', 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 24px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+h1, h2 {
+  margin: 0 0 8px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+  gap: 12px;
+  color: var(--muted);
+}
+
+input[type='number'] {
+  width: 100px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #0b1220;
+  color: var(--text);
+}
+
+input[type='checkbox'] {
+  transform: scale(1.2);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6ee7b7, var(--accent));
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.status {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.error {
+  color: #f87171;
+  font-size: 12px;
+}
